@@ -115,7 +115,15 @@ Keunggulan vs ojol:
 ## Live Demo
 
 - 🌐 Dashboard: [ngupingupi.me/app](https://ngupingupi.me/app)
-- 📱 WhatsApp: _(hubungi untuk demo)_
+- 📱 WhatsApp: [+62 877-8643-4813](https://wa.me/6287786434813)
+
+## Screenshots
+
+### Order Flow
+![Order Flow](screenshots/wa-order-flow.jpg)
+
+### QRIS Payment
+![QRIS Payment](screenshots/wa-qris-payment.jpg)
 
 ---
 
